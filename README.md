@@ -7,4 +7,4 @@
 javar -jar jd-gui-1.6.6.jar
 
 
-![This is an alt text.](/image/image.png "This is a jd-gui execution")
+![This is an alt text.](image/image.png "This is a jd-gui execution")
